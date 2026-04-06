@@ -1,0 +1,802 @@
+❌ Database connection failed: connect ECONNREFUSED 127.0.0.1:3306
+⚠️  Server will start but database operations will fail.
+💡 Please ensure MySQL is running and credentials are correct.
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id FROM system_settings WHERE setting_key = ?
+Params count: 1 Params: [ 'site_name' ]
+⚠️  Failed to initialize default settings: connect ECONNREFUSED 127.0.0.1:3306
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT a.id, a.title, a.due_date, a.course_id, c.title as course_title
+       FROM assignments a
+       JOIN courses c ON a.course_id = c.id
+       WHERE a.is_published = TRUE
+         AND a.due_date 
+Params count: 0 Params: []
+Error sending deadline reminders: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at checkAndSendDeadlineReminders (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\utils\deadlineReminder.js:16:38)
+    at Timeout._onTimeout (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\server.js:126:5)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:14:31
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:14:31
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi2004@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'visinigirimeenakshi29@gmail.com' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}
+Database query error: connect ECONNREFUSED 127.0.0.1:3306
+SQL: SELECT id, email, password_hash, first_name, last_name, role, is_verified
+     FROM users WHERE email = ?
+Params count: 1 Params: [ 'student@lms.edu' ]
+Error: Error: connect ECONNREFUSED 127.0.0.1:3306
+    at PromisePool.execute (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\mysql2\lib\promise\pool.js:54:22)
+    at query (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\config\database.js:50:34)
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\controllers\authController.js:73:23
+    at C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\errorHandler.js:61:19
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at validate (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\middleware\validation.js:18:3)
+    at Layer.handle [as handle_request] (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express\lib\router\route.js:149:13)
+    at middleware (C:\Users\HP\Downloads\lms-project (2)\lms-project\backend\node_modules\express-validator\lib\middlewares\check.js:16:13) {
+  code: 'ECONNREFUSED',
+  errno: -4078,
+  sql: undefined,
+  sqlState: undefined,
+  sqlMessage: undefined
+}

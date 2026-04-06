@@ -1,0 +1,13 @@
+
+> lms-backend@1.0.0 start
+> node server.js
+
+🚀 Server running on port 5000 in development mode
+📡 API available at http://localhost:5000/api/v1
+🔌 Socket.io ready for connections
+✅ Database connected successfully
+✅ Default system settings initialized
+Sent 0 deadline reminders
+[0mGET /favicon.ico [33m404[0m 4.952 ms - 46[0m
+[0mGET /health [32m200[0m 1.164 ms - 89[0m
+[0mPOST /api/v1/auth/login [32m200[0m 384.421 ms - 618[0m
